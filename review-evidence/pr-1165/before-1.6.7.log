@@ -1,0 +1,38 @@
+
+
+  cbor node
+    ✓ should be loaded with correct defaults
+    ✓ should pack an object
+    ✓ should unpack a Buffer
+    ✓ should error if the buffer fails to decode
+    ✓ ignore msg with no payload
+    ✓ should encode a object without losing precision or reporting an error
+    ✓ should decode a object without losing precision or reporting an error
+    ✓ should encode a array without losing precision or reporting an error
+    ✓ should decode a array without losing precision or reporting an error
+    ✓ should encode a nested object without losing precision or reporting an error
+    ✓ should decode a nested object without losing precision or reporting an error
+    ✓ should encode a standalone integer without losing precision or reporting an error
+    ✓ should decode a standalone integer without losing precision or reporting an error
+    ✓ should encode a ordinary object without losing precision or reporting an error
+    ✓ should decode a ordinary object without losing precision or reporting an error
+    1) should preserve an error for genuinely invalid CBOR
+
+
+  15 passing (181ms)
+  1 failing
+
+  1) cbor node
+       should preserve an error for genuinely invalid CBOR:
+
+      AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+      + expected - actual
+
+      -false
+      +true
+
+      at <checkout>/test/parsers/cbor/70-cbor_spec.js:144:24
+      at <shared-test-dependencies>/node_modules/node-red-node-test-helper/index.js:288:24

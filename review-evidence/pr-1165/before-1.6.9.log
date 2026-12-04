@@ -1,0 +1,22 @@
+
+
+  cbor node
+    ✓ should be loaded with correct defaults
+    ✓ should pack an object
+    ✓ should unpack a Buffer
+    ✓ should error if the buffer fails to decode
+    ✓ ignore msg with no payload
+    ✓ should encode a object without losing precision or reporting an error
+    ✓ should decode a object without losing precision or reporting an error
+    ✓ should encode a array without losing precision or reporting an error
+    ✓ should decode a array without losing precision or reporting an error
+    ✓ should encode a nested object without losing precision or reporting an error
+    ✓ should decode a nested object without losing precision or reporting an error
+    ✓ should encode a standalone integer without losing precision or reporting an error
+    ✓ should decode a standalone integer without losing precision or reporting an error
+    ✓ should encode a ordinary object without losing precision or reporting an error
+    ✓ should decode a ordinary object without losing precision or reporting an error
+    ✓ should preserve an error for genuinely invalid CBOR
+
+
+  16 passing (177ms)

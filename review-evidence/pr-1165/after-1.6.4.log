@@ -1,0 +1,76 @@
+
+
+  base64 node
+    ✓ should be loaded with correct defaults
+    ✓ should convert a Buffer to base64
+    ✓ should convert a Buffer to base64 using another property - foo
+    ✓ should convert base64 to a Buffer
+    ✓ should convert base64 to a Buffer using another property - foo
+    ✓ should try to encode a non base64 string
+    ✓ ignore msg with a boolean payload
+    ✓ ignore msg with a numeric payload
+    ✓ ignore msg with an object payload
+    ✓ ignore msg with no payload
+    ✓ can force encode string to base64
+    ✓ can force encode boolean to base64
+    ✓ can force encode number to base64
+    ✓ can force encode object to base64
+    ✓ can force decode base64 to string
+    ✓ wont decode base64 to string if not a valid string (47ms)
+    ✓ wont decode base64 to string if not a string (47ms)
+
+  cbor node
+    ✓ should be loaded with correct defaults
+    ✓ should pack an object
+    ✓ should unpack a Buffer
+    ✓ should error if the buffer fails to decode
+    ✓ ignore msg with no payload
+    ✓ should encode a object without losing precision or reporting an error
+    ✓ should decode a object without losing precision or reporting an error
+    ✓ should encode a array without losing precision or reporting an error
+    ✓ should decode a array without losing precision or reporting an error
+    ✓ should encode a nested object without losing precision or reporting an error
+    ✓ should decode a nested object without losing precision or reporting an error
+    ✓ should encode a standalone integer without losing precision or reporting an error
+    ✓ should decode a standalone integer without losing precision or reporting an error
+    ✓ should encode a ordinary object without losing precision or reporting an error
+    ✓ should decode a ordinary object without losing precision or reporting an error
+    ✓ should preserve an error for genuinely invalid CBOR
+
+  geohash node
+    ✓ should be loaded with correct defaults
+    ✓ should convert payload lat,lon to geohash
+    ✓ should convert payload lat,lon to geohash at low precision
+    ✓ should convert payload lat,lon > 90/180 to geohash
+    ✓ should convert payload lat,lon < -90/-180 to geohash
+    ✓ should convert payload object lat,lon to geohash
+    ✓ should convert payload object lat,lon to geohash
+    ✓ should convert payload object lat,lon to geohash (low precision)
+    ✓ should convert payload geohash to lat.lon
+    ✓ should convert location lat, lon to geohash
+    ✓ should convert location lat, lon to geohash (low precision)
+    ✓ should convert location geohash to lat.lon
+    ✓ should warn if given a duff string (51ms)
+    ✓ should warn if given a non numeric pair of numbers (52ms)
+    ✓ should warn if given a string with wrong number of parts (52ms)
+    ✓ should warn if not string or object (51ms)
+    ✓ should warn if location object with only a lat (or lon) (51ms)
+    ✓ should warn if payload object with only a lat (or lon) (51ms)
+
+  markdown node
+    ✓ should be loaded with correct defaults
+    ✓ should convert a string to html
+    ✓ should ignore other types - object
+    ✓ should ignore other types - number
+    ✓ should ignore other types - boolean
+    ✓ should ignore other types - array
+
+  msgpack node
+    ✓ should be loaded with correct defaults
+    ✓ should pack an object
+    ✓ should unpack a Buffer
+    ✓ should error if the buffer fails to decode
+    ✓ ignore msg with no payload
+
+
+  62 passing (900ms)

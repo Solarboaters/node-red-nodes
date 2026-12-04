@@ -1,0 +1,98 @@
+[
+  {
+    "codec": "1.6.0",
+    "command": [
+      "node",
+      "node_modules/mocha/bin/_mocha",
+      "--timeout",
+      "3000",
+      "test/parsers/*/*_spec.js"
+    ],
+    "exit_code": 0,
+    "phase": "after"
+  },
+  {
+    "codec": "1.6.3",
+    "command": [
+      "node",
+      "node_modules/mocha/bin/_mocha",
+      "--timeout",
+      "3000",
+      "test/parsers/*/*_spec.js"
+    ],
+    "exit_code": 0,
+    "phase": "after"
+  },
+  {
+    "codec": "1.6.4",
+    "command": [
+      "node",
+      "node_modules/mocha/bin/_mocha",
+      "--timeout",
+      "3000",
+      "test/parsers/*/*_spec.js"
+    ],
+    "exit_code": 0,
+    "phase": "after"
+  },
+  {
+    "codec": "1.6.5",
+    "command": [
+      "node",
+      "node_modules/mocha/bin/_mocha",
+      "--timeout",
+      "3000",
+      "test/parsers/*/*_spec.js"
+    ],
+    "exit_code": 0,
+    "phase": "after"
+  },
+  {
+    "codec": "1.6.6",
+    "command": [
+      "node",
+      "node_modules/mocha/bin/_mocha",
+      "--timeout",
+      "3000",
+      "test/parsers/*/*_spec.js"
+    ],
+    "exit_code": 0,
+    "phase": "after"
+  },
+  {
+    "codec": "1.6.7",
+    "command": [
+      "node",
+      "node_modules/mocha/bin/_mocha",
+      "--timeout",
+      "3000",
+      "test/parsers/*/*_spec.js"
+    ],
+    "exit_code": 0,
+    "phase": "after"
+  },
+  {
+    "codec": "1.6.8",
+    "command": [
+      "node",
+      "node_modules/mocha/bin/_mocha",
+      "--timeout",
+      "3000",
+      "test/parsers/*/*_spec.js"
+    ],
+    "exit_code": 0,
+    "phase": "after"
+  },
+  {
+    "codec": "1.6.9",
+    "command": [
+      "node",
+      "node_modules/mocha/bin/_mocha",
+      "--timeout",
+      "3000",
+      "test/parsers/*/*_spec.js"
+    ],
+    "exit_code": 0,
+    "phase": "after"
+  }
+]
